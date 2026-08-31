@@ -34,7 +34,7 @@ Installation
 install.packages(c("rstan", "Seurat", "devtools"))
 
 # Install this fork
-devtools::install_github("brandonlukas/BITFAM")
+devtools::install_github("YDaiLab/BITFAM2")
 
 # Load
 library(BITFAM2)  # functions are named BITFAM_*
