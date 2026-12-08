@@ -1,4 +1,4 @@
-BITFAM2
+BITFAM_plus (R package BITFAMplus)
 Copyright 2025-2026 Brandon Lukas
 
 This product includes software developed as part of BITFAM
@@ -14,7 +14,8 @@ This is a MODIFIED version of BITFAM. Changes relative to the upstream
 project are listed in Readme.md under "What this fork changes" and
 summarised here:
 
-  - Package renamed from BITFAM to BITFAM2 (version 1.2.0).
+  - Package renamed from BITFAM to BITFAMplus (BITFAM_plus), version 1.3.0;
+    versions up to 1.2.0 of this fork were named BITFAM2.
   - BITFAM() now takes a user-supplied binary gene x TF prior network
     matrix (`network`) directly, replacing the `species`,
     `interseted_TF` and `scATAC_obj` arguments and the ChIP-seq target

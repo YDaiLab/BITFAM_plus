@@ -1,5 +1,5 @@
-BITFAM (custom GRN fork)
-========================
+BITFAM_plus: BITFAM with a custom regulatory network
+===================================================
 
 BITFAM infers transcription factor (TF) activity from scRNA-seq by factorizing expression into per-cell activities and TF–gene weights while respecting a supplied TF–target prior.
 
@@ -14,7 +14,8 @@ What this fork changes
 This is a modified version of BITFAM (https://github.com/jaleesr/BITFAM).
 Changes relative to upstream:
 
-- Package renamed from `BITFAM` to `BITFAM2` (version 1.2.0).
+- Package renamed from `BITFAM` to `BITFAMplus` (BITFAM_plus), version 1.3.0;
+  versions up to 1.2.0 of this fork were named `BITFAM2`.
 - `BITFAM()` takes a user-supplied binary gene × TF prior network matrix
   (`network`) directly, replacing the `species`, `interseted_TF` and
   `scATAC_obj` arguments and the ChIP-seq target sets bundled in
@@ -34,10 +35,10 @@ Installation
 install.packages(c("rstan", "Seurat", "devtools"))
 
 # Install this fork
-devtools::install_github("YDaiLab/BITFAM2")
+devtools::install_github("YDaiLab/BITFAM_plus")
 
 # Load
-library(BITFAM2)  # functions are named BITFAM_*
+library(BITFAMplus)  # functions are named BITFAM_*
 ```
 
 Quickstart
@@ -47,7 +48,7 @@ library(dplyr)
 library(tidyr)
 library(tibble)
 library(Seurat)
-library(BITFAM2)
+library(BITFAMplus)
 
 # 1) Prepare expression (log-normalized counts)
 cells <- NormalizeData(CreateSeuratObject(counts = raw_counts))
